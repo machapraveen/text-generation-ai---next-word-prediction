@@ -4,37 +4,43 @@
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-
+![ML](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 [![Stars](https://img.shields.io/github/stars/machapraveen/text-generation-ai---next-word-prediction?style=for-the-badge)](https://github.com/machapraveen/text-generation-ai---next-word-prediction/stargazers)
+[![Issues](https://img.shields.io/github/issues/machapraveen/text-generation-ai---next-word-prediction?style=for-the-badge)](https://github.com/machapraveen/text-generation-ai---next-word-prediction/issues)
 
 </div>
 
 ## 📖 Overview
 
-Text Generation AI - Next Word Prediction is a comprehensive implementation showcasing advanced techniques and modern development practices. This project demonstrates practical applications and provides hands-on experience with cutting-edge technologies.
+Next word prediction model for text generation using neural networks
+
+This project demonstrates practical implementation of advanced concepts and provides hands-on experience with modern technologies and best practices.
 
 ## ✨ Key Features
 
-- 🔥 **Professional Implementation**: Industry-standard coding practices and architecture
-- 🛠️ **Modern Tech Stack**: Utilizing the latest tools and frameworks
-- 📊 **Comprehensive Documentation**: Detailed guides and examples
-- 🧪 **Well-Tested**: Robust testing and quality assurance
-- 🚀 **Production Ready**: Optimized for performance and scalability
+- 🔥 **Text generation**
+- 🔥 **Word prediction**
+- 🔥 **Neural language modeling**
+- 🔥 **Sequence prediction**
 
 ## 🛠️ Technology Stack
 
+- **Python**
 - **Jupyter**
+- **Neural Networks**
+- **NLP**
+- **Machine Learning**
 
 ## 🚀 Quick Start
 
 ### Prerequisites
 
 - Python 3.8 or higher
+- Jupyter Notebook (for .ipynb files)
 
-- Jupyter Notebook
+
 
 ### Installation
 
@@ -46,8 +52,7 @@ Text Generation AI - Next Word Prediction is a comprehensive implementation show
 
 2. **Install dependencies**
    ```bash
-   pip install -e .
-   
+   pip install -r requirements.txt
    ```
 
 3. **Run the application**
@@ -60,33 +65,34 @@ Text Generation AI - Next Word Prediction is a comprehensive implementation show
 ```
 text-generation-ai---next-word-prediction/
 ├── README.md
-├── requirements.txt
 ├── Text Generation AI.ipynb
+├── requirements.txt
 └── ...
 ```
 
 ## 🎯 Usage
 
-This project provides a comprehensive implementation that can be used for:
-
-- Learning and educational purposes
-- Professional development and production use
-- Research and experimentation
-- Integration with other systems
-
 ### Basic Usage
 
-```python
-# Example usage pattern
-# Specific implementation details available in the source code
-```
+This project provides comprehensive functionality for next word prediction model for text generation using neural networks. 
+
+### Advanced Features
+
+The implementation includes advanced capabilities and optimizations for professional use cases.
 
 ## 📈 Performance
 
-- Optimized algorithms and data structures
-- Efficient memory usage
-- Scalable architecture
-- Fast execution times
+- Optimized for efficiency and scalability
+- Modern architecture patterns
+- Best practices implementation
+- Comprehensive error handling
+
+## 🧪 Testing
+
+Run tests to verify functionality:
+```bash
+python -m pytest tests/
+```
 
 ## 🤝 Contributing
 
